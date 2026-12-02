@@ -5,8 +5,8 @@
 # st: "actual" (2Q, ahora en clase) · "base" (siempre repasar) · "repaso" (1Q)
 
 ENG = [
- dict(id="e-pastreg", s="ing", q=2, st="actual", p=1, t="Simple Past: regular verbs (Pop Quiz #2)",
-  kid="Pop Quiz #2 on Thursday, November 26: write the past of regular verbs with correct spelling and make affirmative and negative sentences.",
+ dict(id="e-pastreg", s="ing", q=2, st="actual", p=1, t="Simple Past: regular verbs (quiz jueves 3/12)",
+  kid="Quiz on Thursday, December 3: Simple Past of regular verbs. Write the past with correct spelling, put sentences in order and make negative sentences with didn't. Yesterday I played = ayer jugué. Ayuda: en pasado casi siempre se agrega -ed; con didn't el verbo va SIN -ed.",
   pts=["Rule 1 · Most verbs: add -ed → help → helped, watch → watched, paint → painted",
        "Rule 2 · Consonant + y: change y to i and add -ed → carry → carried",
        "Rule 3 · Vowel + y: just add -ed → play → played, stay → stayed",
@@ -14,6 +14,7 @@ ENG = [
        "The 16 verbs: carry, dress up, drop, help, laugh, look for, paint, share, shout, wait, watch, play, stay, visit, cook, call",
        "Affirmative: I played soccer yesterday. / She cooked rice.",
        "Negative: did not (didn't) + verb WITHOUT -ed → I didn't play. / She didn't cook."],
+  videos=[('Learn regular past tense verbs (for kids)', 'vbymbyKVK8I'), ('Simple past verbs practice for kids (MintESL)', 'FDPkj7tFYWs')],
   quiz=[("Past of «carry»:", ["carried", "carryed", "carred"], 0, "Consonant + y → change y to i + ed: carried."),
         ("Past of «play»:", ["played", "plaied", "playd"], 0, "Vowel + y → just add -ed: played."),
         ("Past of «drop»:", ["dropped", "droped", "dropt"], 0, "Double the p: dropped."),
@@ -25,7 +26,9 @@ ENG = [
         ("Negative: She ___ dinner last night.", ["didn't cook", "didn't cooked", "not cooked"], 0, "didn't + verb without -ed: didn't cook."),
         ("Negative: We ___ for the bus.", ["didn't wait", "didn't waited", "wasn't wait"], 0, "didn't wait (no -ed after didn't)."),
         ("Which sentence is correct?", ["They laughed at the clown.", "They laughd at the clown.", "They laughed not at the clown."], 0, "laugh → laughed."),
-        ("Which is the negative of «I called my friend»?", ["I didn't call my friend.", "I didn't called my friend.", "I not called my friend."], 0, "didn't + call.")]),
+        ("Which is the negative of «I called my friend»?", ["I didn't call my friend.", "I didn't called my friend.", "I not called my friend."], 0, "didn't + call."),
+        ("Put in order: soccer / played / I / yesterday", ["I played soccer yesterday.", "Played I soccer yesterday.", "Yesterday soccer I played."], 0, "Subject + verb + object + time: I played soccer yesterday."),
+        ("Put in order: didn't / TV / watch / He", ["He didn't watch TV.", "He watch didn't TV.", "Didn't he TV watch."], 0, "Subject + didn't + verb + object.")]),
  dict(id="e-unit7verbs", s="ing", q=2, st="actual", p=2, t="Unit 7: 12 verbs (Pop Quiz #1)",
   kid="Learn the 12 action words of Unit 7. You need to know them in pictures and use them in sentences.",
   pts=["carry = cargar · dress up = disfrazarse · drop = dejar caer · help = ayudar",
