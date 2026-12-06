@@ -147,6 +147,7 @@ MAT = [
         ("124 × 12 = ?", ["1 488", "1 248", "372"], 0, "124 × 2 = 248; 124 × 10 = 1 240; 248 + 1 240 = 1 488."),
         ("213 × 31 = ?", ["6 603", "6 390", "852"], 0, "213 × 1 = 213; 213 × 30 = 6 390; 213 + 6 390 = 6 603.")]),
  dict(id="m-mult2", s="mat", q=2, st="actual", p=1, t="Multiplicar por una cifra",
+  videos=[('Multiplicar con llevadas, paso a paso + ejemplo', 'TXIDHOFLPjU')],
   kid="Primero multiplicas las unidades, luego las decenas. Si pasa de 9, llevas.",
   pts=["Ejemplo 32 × 3: unidades 2 × 3 = 6; decenas 3 × 3 = 9 → 96",
        "Ejemplo 46 × 2: unidades 6 × 2 = 12, escribes 2 y llevas 1; decenas 4 × 2 = 8, más 1 = 9 → 92",

@@ -324,6 +324,7 @@ SOC = [
         ("¿Cuál de estos es un derecho fundamental?", ["La vida", "Acceder a la cultura", "Cuidar el espacio público"], 0, "La vida es un derecho fundamental."),
         ("Cuidar los parques y las plazas (el espacio público) es parte de los derechos…", ["colectivos y del ambiente", "fundamentales", "de propiedad privada"], 0, "El patrimonio y el espacio público son de todos: derechos colectivos.")]),
  dict(id="s-trabajoregiones", s="soc", q=2, st="actual", p=1, t="¿En qué trabaja la gente de mi provincia? (por regiones)",
+  videos=[('Los trabajos de las personas: sector primario, secundario y terciario', 'NsJfgkBl9Xo')],
   kid="Cada región del Ecuador tiene trabajos propios. En la clase sincrónica del jueves 26/11 la Miss Mónica pidió copiar en el cuaderno lo que hacen las personas de la Costa, la Sierra (región Interandina), la Amazonía y Galápagos (región Insular).",
   pts=["Entra en la LECCIÓN ACUMULATIVA de Sociales del miércoles 9/12. Repasa lo que copiaste en el cuaderno: «¿En qué trabaja la gente de mi provincia?»",
        "Costa: pesca artesanal; también trabajo en industrias, artesanías y manufactura",
