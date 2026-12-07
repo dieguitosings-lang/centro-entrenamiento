@@ -24,7 +24,7 @@ ADDED = {**{k: "2026-09-29" for k in ("s-nombres", "f-lieux", "f-temps", "f-vali
          "m-mult2": "2026-10-27", "n-digquiz": "2026-10-29", "d-word": "2026-10-29",
          **{k: "2026-10-09" for k in ("l-conjugacion", "l-silaba", "s-autoridades")},
          **{k: "2026-10-14" for k in ("v-forces", "v-magnets", "s-tradiciones")},
-         "m-azar": "2026-10-18", "s-turismo": "2026-10-20", "d-iconos": "2026-10-22", "l-teatro": "2026-10-23", "l-shakespeare": "2026-11-10", "n-energy": "2026-11-11", "v-weather": "2026-11-16", **{k: "2026-11-18" for k in ("m-mult10", "m-mult2c", "l-rimas", "e-unit7verbs")}, "s-ocupaciones": "2026-11-19", "e-pastreg": "2026-11-25", "v-savewater": "2026-11-25", "s-trabajoregiones": "2026-11-26", "m-patron": "2026-11-27", "s-derechos": "2026-12-01", "m-area": "2026-12-02", **{k: "2026-12-06" for k in ("l-avisos", "l-entonacion", "s-lugares")},
+         "m-azar": "2026-10-18", "s-turismo": "2026-10-20", "d-iconos": "2026-10-22", "l-teatro": "2026-10-23", "l-shakespeare": "2026-11-10", "n-energy": "2026-11-11", "v-weather": "2026-11-16", **{k: "2026-11-18" for k in ("m-mult10", "m-mult2c", "l-rimas", "e-unit7verbs")}, "s-ocupaciones": "2026-11-19", "e-pastreg": "2026-12-07", "v-savewater": "2026-11-25", "s-trabajoregiones": "2026-11-26", "m-patron": "2026-11-27", "s-derechos": "2026-12-01", "m-area": "2026-12-02", **{k: "2026-12-06" for k in ("l-avisos", "l-entonacion", "s-lugares")},
          **{k: "2026-11-02" for k in ("m-sabores", "s-sabores", "l-sabores", "e-therewas", "e-tens")}}
 order = 0
 for group in (MAT, ENG, NAT, ENV, LEN, SOC, FR, DIG):
@@ -58,7 +58,7 @@ ANIMALS = [
  ("frog", "🐸", "green", "four legs", "jump and swim"),
 ]
 put("meta", "week", {"start": "2026-12-07", "end": "2026-12-11", "label": "Semana del 7 al 11 de diciembre",
-  "ing": {"goals": ["Esta semana no hay evaluaciones de inglés publicadas en Teams: repaso suave",
+  "ing": {"goals": ["Jueves 10/12, 7:00: Cumulative Quiz de Language Arts (Simple Past regular verbs, afirmativas y negativas)",
                     "Simple Past regular verbs: reglas de -ed y negativas con didn't",
                     "Siempre: las 12 palabras de la Unit 7, was / were, pronouns y present simple"],
           "topics": ["e-pastreg", "e-unit7verbs", "v-savewater", "v-weather", "e-tens", "e-therewas", "e-waswere", "e-garden", "e-spelling", "e-pronouns", "e-simple", "e-continuous"],
@@ -89,6 +89,8 @@ events = [
   "Papá te imprime la hoja (1 hoja). Resuelve los problemas de razonamiento: escribe los datos, la operación (multiplicación por 2 cifras), la pregunta del problema y la respuesta. Hazla tú solito y luego papá te ayuda a subir la foto a Teams.", ["m-probmult", "m-mult2c"]),
  ("ev-1203-lentarea9", "2026-12-03", "len", "tarea", "Lengua: Tarea #9 en el CUADERNO de Lengua (vence jueves 3/12, 23:59)",
   "Copia la tarea en tu cuaderno de Lengua: 1) pega 5 anuncios clasificados (papá te ayuda a recortarlos de un periódico o revista); 2) escribe 2 oraciones afirmativas, 2 interrogativas (¿…?) y 2 exclamativas (¡…!), con mayúscula al inicio y sus signos. Luego papá te ayuda a subir la foto. ¡Lleva siempre tu cuaderno!", []),
+ ("ev-1210-lacumquiz", "2026-12-10", "ing", "leccion", "Language Arts: CUMULATIVE QUIZ (jueves 10/12, 7:00)",
+  "La Miss Sheyla publicó los temas (lunes 7/12, Teams → Language Arts → 4. Evaluation): 1) identificar los verbos regulares en Simple Past; 2) reconocer oraciones afirmativas y negativas en Simple Past. Cada día: 1) mira el video, 2) lee los puntos, 3) responde las preguntas.", ["e-pastreg", "e-unit7verbs"]),
  ("ev-1203-lapopquiz", "2026-12-03", "ing", "leccion", "Language Arts: quiz de Simple Past regular verbs (jueves 3/12)",
   "La Miss Sheyla dejó juegos para practicar para el quiz del jueves: ordenar oraciones en pasado (afirmativas) y oraciones negativas con didn't. Repasa las reglas de -ed y que después de didn't el verbo va sin -ed.", ["e-pastreg", "e-unit7verbs"]),
  ("ev-1130-efiasinc2", "2026-11-30", "Ed. Física", "tarea", "Ed. Física: Clase asincrónica – Actividad de Educación Física (vence lunes 30/11, 23:59)",
@@ -264,7 +266,7 @@ events = [
 ]
 PRIO = {"ev-1208-matacum": 1, "ev-1208-fvbaile": 2, "ev-1202-socti9": 1, "ev-1202-matasinc4": 2, "ev-1202-socsinc": 3, "ev-1202-frtemps": 4, "ev-1203-lapopquiz": 1, "ev-1203-lentarea9": 2, "ev-1201-matasinc3": 1, "ev-1201-lenasinc2": 2, "ev-1201-fcasinc": 3, "ev-1201-matasinc2": 4, "ev-1126-popquiz2": 1, "ev-1126-socasinc1": 2, "ev-1126-lenavisos": 3, "ev-1119-popquiz": 1, "ev-1119-hw3": 2, "ev-1119-hw4": 3, "ev-1119-mat7": 4, "ev-1124-lenlec1": 1, "ev-1124-socti7": 2, "ev-1124-mat8": 3, "ev-1124-word": 4, "ev-1124-lenpleno": 5, "ev-1125-soctarea1": 1, "ev-1117-hw1num": 1, "ev-1119-hw2hl": 1, "ev-1118-natcoed": 1, "ev-1112-mat6": 1, "ev-1112-len7": 2, "ev-1113-pleno": 2, "ev-1104-rubsoc": 1, "ev-1105-laws": 1, "ev-1105-rubmat": 2, "ev-1105-navio": 3, "ev-1106-proyecto": 1, "ev-1030-natquiz": 1, "ev-1030-natasinc": 2, "ev-1030-hl": 3, "ev-1104-fr7": 1, "ev-1104-socasinc": 2, "ev-1030-word": 4, "ev-1030-batido": 5, "ev-1029-matasinc": 1, "ev-1029-lenfisico": 2, "ev-1027-mat5": 1, "ev-1027-hl": 2, "ev-1028-fr": 1, "ev-1021-nat": 1, "ev-1021-socti5": 2, "ev-1020-env2": 1, "ev-1020-env1": 2, "ev-1015-hw5": 1, "ev-1015-lt4": 2, "ev-1014-socti4": 1, "ev-1013-len": 1, "ev-1013-lt3": 2, "ev-1013-lt2": 3, "ev-1014-soc": 1, "ev-1014-fr": 2, "ev-1014-mat": 3, "ev-1016-mat": 1, "ev-1016-pleno": 2, "ev-1008-mat": 1, "ev-1008-hw3": 2, "ev-1008-hw4": 3, "ev-0930-soc": 1, "ev-0930-nat": 2, "ev-0930-spell": 3, "ev-1001-quiz": 1, "ev-1001-mat": 2}
 for eid, d, s, k, title, detail, tops in events:
-    doc = {"date": d, "subject": s, "kind": k, "title": title, "detail": detail, "topics": tops, "done": d <= "2026-12-05" or eid in ("ev-1202-socti9", "ev-1202-socsinc", "ev-1201-matasinc3", "ev-1201-lenasinc2", "ev-1201-fcasinc", "ev-1201-matasinc2") or eid in ("ev-1117-hw1num", "ev-1119-hw2hl", "ev-1119-popquiz", "ev-1119-hw3", "ev-1119-hw4", "ev-1119-mat7", "ev-1118-natcoed", "ev-1020-env1", "ev-1020-env2", "ev-1029-matasinc", "ev-1030-natquiz", "ev-1104-fr7", "ev-1104-socasinc"), "prio": PRIO.get(eid, 5)}
+    doc = {"date": d, "subject": s, "kind": k, "title": title, "detail": detail, "topics": tops, "done": d <= "2026-12-07" or eid in ("ev-1202-socti9", "ev-1202-socsinc", "ev-1201-matasinc3", "ev-1201-lenasinc2", "ev-1201-fcasinc", "ev-1201-matasinc2") or eid in ("ev-1117-hw1num", "ev-1119-hw2hl", "ev-1119-popquiz", "ev-1119-hw3", "ev-1119-hw4", "ev-1119-mat7", "ev-1118-natcoed", "ev-1020-env1", "ev-1020-env2", "ev-1029-matasinc", "ev-1030-natquiz", "ev-1104-fr7", "ev-1104-socasinc"), "prio": PRIO.get(eid, 5)}
     if "e-spelling" in tops: doc["spell"] = True
     put("events", eid, doc)
 
