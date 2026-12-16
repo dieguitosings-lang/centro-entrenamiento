@@ -26,17 +26,28 @@ ADDED = {**{k: "2026-09-29" for k in ("s-nombres", "f-lieux", "f-temps", "f-vali
          **{k: "2026-10-14" for k in ("v-forces", "v-magnets", "s-tradiciones")},
          "m-azar": "2026-10-18", "s-turismo": "2026-10-20", "d-iconos": "2026-10-22", "l-teatro": "2026-10-23", "l-shakespeare": "2026-11-10", "n-energy": "2026-11-11", "v-weather": "2026-11-16", **{k: "2026-11-18" for k in ("m-mult10", "m-mult2c", "l-rimas", "e-unit7verbs")}, "s-ocupaciones": "2026-11-19", "e-pastreg": "2026-12-07", "v-savewater": "2026-11-25", "s-trabajoregiones": "2026-11-26", "m-patron": "2026-11-27", "s-derechos": "2026-12-01", "m-area": "2026-12-02", "m-reparto": "2026-12-14", **{k: "2026-12-06" for k in ("l-avisos", "l-entonacion", "s-lugares")},
          **{k: "2026-11-02" for k in ("m-sabores", "s-sabores", "l-sabores", "e-therewas", "e-tens")}}
+def quiz_item(q):
+    if q[1] == "escribir":
+        return {"q": q[0], "w": q[2], "e": q[3]}
+    if q[1] == "razonar":
+        return {"q": q[0], "r": q[2], "e": q[3]}
+    return dict({"q": q[0], "o": q[1], "a": q[2], "e": q[3]}, **({"listen": q[4]} if len(q) > 4 else {}))
 order = 0
 for group in (MAT, ENG, NAT, ENV, LEN, SOC, FR, DIG):
     for t in group:
         order += 1
         assert len(t["quiz"]) >= 3, t["id"]
         for q in t["quiz"]:
-            assert 0 <= q[2] < len(q[1]), (t["id"], q[0])
+            if q[1] == "escribir":  # v13: (pregunta, "escribir", ["respuesta", "otra forma"], explicación)
+                assert isinstance(q[2], list) and q[2], (t["id"], q[0])
+            elif q[1] == "razonar":  # v13: (pregunta, "razonar", "respuesta modelo", explicación)
+                assert isinstance(q[2], str) and q[2], (t["id"], q[0])
+            else:
+                assert 0 <= q[2] < len(q[1]), (t["id"], q[0])
         put("topics", t["id"], {
             "subject": t["s"], "quim": t["q"], "status": t["st"], "priority": t["p"],
             "title": t["t"], "kid": t["kid"], "points": t["pts"],
-            "quiz": [dict({"q": q[0], "o": q[1], "a": q[2], "e": q[3]}, **({"listen": q[4]} if len(q) > 4 else {})) for q in t["quiz"]],
+            "quiz": [quiz_item(q) for q in t["quiz"]],
             "videos": [{"title": v[0], "yt": v[1]} for v in t.get("videos", [])],
             "listen": t.get("listen", []), "table": t.get("table"),
             "order": order, "added": ADDED.get(t["id"], "2026-09-26"), "source": "teams"})
